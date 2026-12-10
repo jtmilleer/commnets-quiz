@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "Ch1-Q1",
+    "chapter": "Chapter 1",
+    "question": "A packet contains 4,000 bits and is sent over a link with a transmission rate of 1 Mbps. The link is 160 km long, and the propagation speed is 80,000,000 m/s. What is the transmission delay?",
+    "options": {
+      "A": "2 ms",
+      "B": "4 ms",
+      "C": "6 ms",
+      "D": "8 ms"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Transmission delay = L/R = 4000 bits / 1 Mbps = 4 ms (propagation distance is a distractor)."
+  },
+  {
+    "id": "Ch1-Q2",
+    "chapter": "Chapter 1",
+    "question": "A sender transmits a file to a receiver over 3 consecutive network links with transmission rates of 10 Mbps, 5 Mbps, and 20 Mbps. What is the maximum end-to-end throughput?",
+    "options": {
+      "A": "10 Mbps",
+      "B": "5 Mbps",
+      "C": "20 Mbps",
+      "D": "35 Mbps"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "End-to-end throughput is limited by the bottleneck link: min(10, 5, 20) = 5 Mbps."
+  },
+  {
+    "id": "Ch1-Q3",
+    "chapter": "Chapter 1",
+    "question": "Which type of delay occurs when a packet waits in a router's buffer before being transmitted?",
+    "options": {
+      "A": "Processing delay",
+      "B": "Propagation delay",
+      "C": "Transmission delay",
+      "D": "Queuing delay"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch1-Q4",
+    "chapter": "Chapter 1",
+    "question": "In the Internet protocol stack, what is a transport-layer packet called, and what is a network-layer packet called?",
+    "options": {
+      "A": "Segment; datagram",
+      "B": "Segment; frame",
+      "C": "Message; datagram",
+      "D": "Frame; segment"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch1-Q5",
+    "chapter": "Chapter 1",
+    "question": "Which statement best describes the differences between packet switching and circuit switching?",
+    "options": {
+      "A": "Packet switching reserves dedicated resources for each connection, while circuit switching shares resources between users.",
+      "B": "Circuit switching reserves resources for a connection, while packet switching allows network resources to be shared between users.",
+      "C": "Circuit switching sends data only when network resources are available, while packet switching guarantees dedicated bandwidth.",
+      "D": "Packet switching and circuit switching both reserve a fixed amount of bandwidth before data is sent."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch1-Q6",
+    "chapter": "Chapter 1",
+    "question": "Which situation is most likely to cause packet loss in a packet-switched network?",
+    "options": {
+      "A": "The propagation speed increases.",
+      "B": "Low transmission rate on the inbound links compared to the outbound link.",
+      "C": "Higher transmission rate on the inbound links compared to the outbound link",
+      "D": "Packets arrive at the destination out of order"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q1",
+    "chapter": "Chapter 2",
+    "question": "What is the main purpose of DNS?",
+    "options": {
+      "A": "To send webpages to browsers.",
+      "B": "To translate domain names into IP addresses so devices can find the correct server.",
+      "C": "To translate domain names into IP addresses and download webpages.",
+      "D": "To encrypt data sent over the Internet."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q2",
+    "chapter": "Chapter 2",
+    "question": "What are the application-layer protocols for electronic mail? Select all that apply.",
+    "options": {
+      "A": "DNS",
+      "B": "HTTP",
+      "C": "IMAP",
+      "D": "SMTP"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "SMTP pushes mail between servers; IMAP retrieves it. (HTTP is also used for webmail access.)"
+  },
+  {
+    "id": "Ch2-Q3",
+    "chapter": "Chapter 2",
+    "question": "A client requests a webpage containing an HTML file and five images. How does persistent HTTP improve performance compared to non-persistent HTTP?",
+    "options": {
+      "A": "It establishes a separate TCP connection for each requested object, allowing faster individual downloads.",
+      "B": "It eliminates the need for TCP acknowledgments when transferring multiple objects.",
+      "C": "It allows multiple objects to be transferred over the same TCP connection, reducing connection establishment overhead.",
+      "D": "It automatically caches all requested objects, eliminating subsequent requests to the server."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q4",
+    "chapter": "Chapter 2",
+    "question": "Which of the following is NOT a component of email application?",
+    "options": {
+      "A": "Mail servers",
+      "B": "SMTP",
+      "C": "User agents",
+      "D": "UDP"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q5",
+    "chapter": "Chapter 2",
+    "question": "What is the cause of the Head-of-Line problem addressed by HTTP/2?",
+    "options": {
+      "A": "The first webpage loaded by a browser could not retrieve cookies, preventing sites from consistently remembering users.",
+      "B": "A new TCP connection was established for each resource request, causing delays due to connection overhead.",
+      "C": "HTTP/1.1 was a stateful application, so the first client request often delayed requests from other clients.",
+      "D": "Web resources were downloaded in sequence, so large resource downloads blocked the downloads of smaller resources."
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q6",
+    "chapter": "Chapter 2",
+    "question": "A browser already has a web page cached. It sends a conditional HTTP GET, and the server confirms that the page has not changed. What happens next?",
+    "options": {
+      "A": "The server sends 200 OK with the entire page.",
+      "B": "The server sends 200 OK without the page body, and the browser uses its cached copy.",
+      "C": "The server sends 304 Not Modified with the entire page.",
+      "D": "The server sends 304 Not Modified without the page body, and the browser uses its cached copy."
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q7",
+    "chapter": "Chapter 2",
+    "question": "A client sends two separate 100-byte messages over a TCP connection, but the server receives 200 bytes in a single read. Which statement correctly explains this behavior?",
+    "options": {
+      "A": "TCP combines messages whenever they have the same destination port.",
+      "B": "TCP provides a continuous byte stream without preserving application message boundaries.",
+      "C": "TCP preserves message boundaries only when the sender waits for an acknowledgment before sending the next message.",
+      "D": "5"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q8",
+    "chapter": "Chapter 2",
+    "question": "A user types a website's domain name into their browser. Which protocol is responsible for finding the IP address associated with that domain name?",
+    "options": {
+      "A": "HTTP",
+      "B": "TCP",
+      "C": "DNS",
+      "D": "SMTP"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q9",
+    "chapter": "Chapter 2",
+    "question": "Which of the following correctly describes the differences between TCP and UDP?",
+    "options": {
+      "A": "TCP guarantees reliable delivery and minimum throughput, while UDP guarantees low delay.",
+      "B": "UDP provides reliable delivery without establishing a connection.",
+      "C": "TCP provides reliable, ordered delivery and congestion control, while UDP provides connectionless service without guaranteed delivery.",
+      "D": "TCP and UDP both guarantee reliable delivery but differ in their transmission rates."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch2-Q10",
+    "chapter": "Chapter 2",
+    "question": "Which statement best describes persitent HTTP?",
+    "options": {
+      "A": "It opens a new TCP connection for every requested object",
+      "B": "It reuses the same TCP connection for multiple requests and responses",
+      "C": "It stores every requested webpage permanently in the browser",
+      "D": "It uses UDP instead of TCP to transfer webpage objects"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q1",
+    "chapter": "Chapter 3",
+    "question": "A TCP sender has a congestion window (cwnd) of 32 MSS when it receives three duplicate ACKs, indicating packet loss. Assuming no subsequent packet loss, how would TCP Tahoe and TCP Reno Respond differently?",
+    "options": {
+      "A": "Both TCP Tahoe and TCP Reno set cwnd to 1 MSS and enter slow start",
+      "B": "TCP Tahoe reduces cwnd to 16 MSS and enters congestion avoidance, while TCP Reno resets cwnd to 1 MSS and enters slow start",
+      "C": "TCP Tahoe resets cwnd to 1 MSS and enters slow start, while TCP Reno uses fast recovery and enters congestion avoidance with a cwnd of 16 MSS.",
+      "D": "Both TCP Tahoe and TCP Reno reduce cwnd to 16 MSS and enter congestion avoidance."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q2",
+    "chapter": "Chapter 3",
+    "question": "Which transport layer protocol needs a three-way handshake to establish a connection?",
+    "options": {
+      "A": "DNS",
+      "B": "TCP",
+      "C": "SNMP",
+      "D": "QUIC"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q3",
+    "chapter": "Chapter 3",
+    "question": "A TCP sender has a congestion window of 24 KB and a receiver-advertised window of 16 KB. If 10 KB of data is already in flight, how much additional data can the sender transmit before receiving another acknowledgment?",
+    "options": {
+      "A": "6 KB",
+      "B": "14 KB",
+      "C": "16 KB",
+      "D": "30 KB"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Usable window = min(cwnd, rwnd) - in flight = min(24, 16) - 10 = 6 KB."
+  },
+  {
+    "id": "Ch3-Q4",
+    "chapter": "Chapter 3",
+    "question": "A Go-Back-N sender with window size N=4 sends packets 0, 1, 2, and 3. Packet 1 is lost, and packets 0, 2, and 3 arrive at the receiver. When the sender's timer expires, which packets does it retransmit?",
+    "options": {
+      "A": "Packet 1 only",
+      "B": "Packets 1, 2, and 3",
+      "C": "Packets 0, 1, 2, and 3",
+      "D": "Packets 2 and 3 only"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q5",
+    "chapter": "Chapter 3",
+    "question": "A TCP sender sends three segments of 120, 180, and 250 bytes, starting at sequence number 400. All earlier bytes were received. If only the second segment is lost, what are the third segment's sequence number and the ACK number after it arrives?",
+    "options": {
+      "A": "700 and 950",
+      "B": "520 and 700",
+      "C": "700 and 520",
+      "D": "699 and 519"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Segments cover 400-519, 520-699, 700-949. Third starts at 700; receiver still ACKs 520 (next expected byte)."
+  },
+  {
+    "id": "Ch3-Q6",
+    "chapter": "Chapter 3",
+    "question": "Why is it important for TCP to have a relatively accurate EstimatedRTT?",
+    "options": {
+      "A": "An estimate that is too low can cause unnecessary retransmissions, while a estimate that is too high can cause TCP to respond slowly to packet losses.",
+      "B": "An accurate EstimatedRTT ensures that packets always arrive in the correct order.",
+      "C": "A accurate EstimatedRTT prevents congestion from occurring on the network.",
+      "D": "An accurate EstimatedRTT allows TCP to send data without acknowledgments."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q7",
+    "chapter": "Chapter 3",
+    "question": "What problem do sequence numbers address?",
+    "options": {
+      "A": "A packet can be retransmitted if the ACK for it was corrupted/lost. Sequence numbers make it clear when the same piece of data has been transmitted multiple times. They also indicate what order packets should be in, and missing sequence numbers tell the receiver that some packets have been lost.",
+      "B": "Sequence numbers detect corruption in a packet's data. If a sequence number does not equal the checksum, there has been corruption.",
+      "C": "Sequence numbers help with flow control, as they tell the receiver how much data the sender can handle at once.",
+      "D": "The network layer often has issues finding a route for the packets. Sequence numbers contain routing information for the network layer."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q8",
+    "chapter": "Chapter 3",
+    "question": "What happens when a receiving host detects a checksum error in a UDP segment?",
+    "options": {
+      "A": "The receiver requests retransmission of the segment.",
+      "B": "The receiver corrects the corrupted bits using the checksum.",
+      "C": "The receiver discards the corrupted segment without requesting retransmission.",
+      "D": "The receiver establishes a TCP connection to recover the lost data."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q9",
+    "chapter": "Chapter 3",
+    "question": "Which header fields does a receiving host use to demultiplex an incoming UDP segment?",
+    "options": {
+      "A": "Destination port number only.",
+      "B": "Source and destination port numbers.",
+      "C": "Source IP and destination port.",
+      "D": "The 4-tuple of source/dest IPs and ports."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "UDP sockets are identified by (dest IP, dest port); on a host, the destination port picks the socket."
+  },
+  {
+    "id": "Ch3-Q11",
+    "chapter": "Chapter 3",
+    "question": "What is the main purpose of TCP flow control?",
+    "options": {
+      "A": "To prevent the sender from overwhelming the receiver’s buffer",
+      "B": "To determine the shortest path through the network",
+      "C": "To encrypt data before transmission",
+      "D": "To prevent congestion in netwrok routers"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q12",
+    "chapter": "Chapter 3",
+    "question": "In TCP Reno, how does the sender respond differently to a timeout than to the receipt of three duplicate ACKs?",
+    "options": {
+      "A": "On a timeout, cwnd drops to 1 MSS and the sender re-enters slow start. On three duplicate ACKs, cwnd is cut roughly in half and the sender stays in congestion avoidance.",
+      "B": "On a timeout, cwnd drops to 1 MSS and the sender re-enters slow start. On three duplicate ACKs, cwnd also drops to 1 MSS and the sender re-enters slow start.",
+      "C": "On a timeout, cwnd is cut roughly in half. On three duplicate ACKs, cwnd drops to 1 MSS.",
+      "D": "Both events cause the sender to stop transmitting until the receiver advertises a larger receive window."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q13",
+    "chapter": "Chapter 3",
+    "question": "A sender using the Selective Repeat protocol transmits packets 0, 1, 2, and 3. Packet 1 is lost, but packets 0, 2, an 3 successfully arrive at the receiver. How does the receiver handle packets 2 and 3, assuming they are within its receiving window?",
+    "options": {
+      "A": "It discards both packets and waits for packet 1 to arrive.",
+      "B": "It acknowledges and buffers both packets until packet 1 arrives.",
+      "C": "It acknowledges both packets and immediately delivers them to the upper layer.",
+      "D": "It buffers both packets but does not acknowledge them until packet 1 arrives."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q14",
+    "chapter": "Chapter 3",
+    "question": "What are the two main pipelined reliable data transfer protocols?",
+    "options": {
+      "A": "Congestion Control and Flow Control",
+      "B": "Go-Back-N and Selective Repeat",
+      "C": "Rwnd and cwnd windows",
+      "D": "Timeout and Send-All"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q15",
+    "chapter": "Chapter 3",
+    "question": "In TCP fast retransmit, what causes the sender to resend a segment before its timer expires?",
+    "options": {
+      "A": "Receiving 3 duplicate ACKs for the same data",
+      "B": "Receiving a segment with the FIN bit set",
+      "C": "The receiver advertising an rwnd of 0",
+      "D": "The SampleRTT beng larger than the EstimatedRTT"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q16",
+    "chapter": "Chapter 3",
+    "question": "A TCP connection has a round-trip time (RTT) of 50 ms and a maximum segment size (MSS) of 1460 bytes. Assume the connection is in steady state, packet loss occurs each time the congestion window reaches its maximum value of W = 10 MSS, and there is no receiver-window bottleneck. Using the macroscopic steady-state model (average window size = 0.75 × W), what is the approximate average throughput?",
+    "options": {
+      "A": "1.75 Mbps",
+      "B": "2.34 Mbps",
+      "C": "3.50 Mbps",
+      "D": "0.29 Mbps"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Avg throughput = 0.75 * W * MSS / RTT = 0.75 * 10 * 1460 * 8 bits / 0.05 s ~= 1.75 Mbps."
+  },
+  {
+    "id": "Ch3-Q17",
+    "chapter": "Chapter 3",
+    "question": "Which TCP bit is used to close a connection?",
+    "options": {
+      "A": "SYN",
+      "B": "FIN",
+      "C": "ACK",
+      "D": "Checksum"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q18",
+    "chapter": "Chapter 3",
+    "question": "During the TCP congestion avoidance phase, assuming no packet loss occurs and acks arrive normally, how does the sender adjust its congestion window (cwnd)?",
+    "options": {
+      "A": "It doubles cwnd every RTT until packet loss is detected",
+      "B": "It increases cwnd linearly by 1 MSS per RTT",
+      "C": "It increases cwnd by 1 MSS for every individual ACK recieved",
+      "D": "It keeps cwnd constant at ssthresh until a timeout occurs"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q19",
+    "chapter": "Chapter 3",
+    "question": "During the TCP three way handshake, which control flag bit(s) are set in the second segment sent from the server back to the client?",
+    "options": {
+      "A": "ACK only",
+      "B": "SYN only",
+      "C": "SYN and ACK",
+      "D": "SYN and FIN"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch3-Q20",
+    "chapter": "Chapter 3",
+    "question": "How does TCP ensure reliable data delivery when a packet is lost during transmission?",
+    "options": {
+      "A": "It increases the transmission speed to compensate for the lost packet",
+      "B": "It uses sequence numbers, acknowledgments, and retransmissions to recover lost data",
+      "C": "It switches from TCP to UDP to recover the lost packet",
+      "D": "It relies on the network layer to guarantee packet delivery"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q1",
+    "chapter": "Chapter 4",
+    "question": "A router has three matching forwarding table entries for an incoming packet: /16 on interface 1, /20 on interface 2, and /22 on interface 3. Which interface should the router use?",
+    "options": {
+      "A": "Interface 1",
+      "B": "Interface 2",
+      "C": "Interface 3",
+      "D": "The default interface"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q2",
+    "chapter": "Chapter 4",
+    "question": "Consider FIFO, Priority, Round Robin (RR), and Weighted Fair Queueing (WFQ) packet scheduling disciplines. Which of these ensures that all packets depart in the order that they arrived?",
+    "options": {
+      "A": "FIFO",
+      "B": "Priority",
+      "C": "Round Robin",
+      "D": "Weighted Fair Queueing"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q3",
+    "chapter": "Chapter 4",
+    "question": "When a client initially requests an IP address through DHCP and does not yet know the IP address of a DHCP server, what destination IP address is used for the DHCP broadcast message?",
+    "options": {
+      "A": "0.0.0.0",
+      "B": "255.255.255.255",
+      "C": "100.100.100.100",
+      "D": "The IP address of the DHCP Server"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q4",
+    "chapter": "Chapter 4",
+    "question": "Which IP header field limits how many routers a packet can pass through?",
+    "options": {
+      "A": "Source IP Address",
+      "B": "Time to Live (TTL)",
+      "C": "Destination IP Address",
+      "D": "Protocol Number"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q5",
+    "chapter": "Chapter 4",
+    "question": "On one substation output link, routine packet R1 is transmitting and routine packet R2 waits when urgent H arrives. No more packets arrive; transmissions cannot be interrupted. Give the completion order for FIFO versus strict priority (H above R1/R2).",
+    "options": {
+      "A": "FIFO: R1, R2, H; Priority: R1, H, R2",
+      "B": "FIFO: R1, R2, H; Priority: R1, R2, H",
+      "C": "FIFO: R1, H, R2; Priority: R1, H, R2",
+      "D": "FIFO: R1, H, R2; Priority: R1, R2, H"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "FIFO serves in arrival order (R1, R2, H). Priority: R1 can't be interrupted, then H jumps ahead of R2."
+  },
+  {
+    "id": "Ch4-Q6",
+    "chapter": "Chapter 4",
+    "question": "A congested substation link switches from FIFO to strict priority for alarms over routine measurements. Packet sizes, arrivals, bit rate, and path stay fixed; no packets are dropped. Which effect is possible?",
+    "options": {
+      "A": "Alarm packets spend less time being transmitted onto the link; routine packets keep the same transmission time.",
+      "B": "Alarm packets may spend less time waiting in the queue, while routine packets may wait longer.",
+      "C": "Alarm packets spend less time propagating along the link; routine packets keep the same propagation time.",
+      "D": "Both traffic classes spend less time waiting because priority scheduling reduces the traffic entering the queue."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q7",
+    "chapter": "Chapter 4",
+    "question": "A host that uses IPv6 wishes to send data through a network built for IPv4 traffic. Is this possible, and if so how can it be accomplished?",
+    "options": {
+      "A": "The data can be sent just like IPv4 data. Even routers initially built for IPv4 can understand IPv6 addresses just fine.",
+      "B": "The path the packets should take is figured out on the host's machine. This data is then relayed to the network, allowing it to pass the data through without needing to be able to use IPv6.",
+      "C": "This is possible via tunneling; The IPv6 datagram is contained in the payload of the IPv4 datagram.",
+      "D": "This is not possible. IPv6 cannot use any IPv4 infrastructure. The routers must all be upgraded before the data can be sent."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q8",
+    "chapter": "Chapter 4",
+    "question": "What causes Head-of-the-Line (HOL) blocking in a router?",
+    "options": {
+      "A": "A front packet at an input queue is blocked, holding up packets behind it.",
+      "B": "An output link runs faster than the switch fabric.",
+      "C": "A packet's Time to Live (TTL) reaches zero.",
+      "D": "The router's routing table has no matching prefix."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q9",
+    "chapter": "Chapter 4",
+    "question": "Two laptops at my house, 192.168.1.5 and 192.168.1.6, both send from port 4000 to the same server 128.119.40.186 port 80. The router's public IP is 24.34.112.235. In the NAT table the first laptop got port 5001 and the second laptop got port 5002. A reply shows up at the router with destination 24.34.112.235 port 5002. What does the router do with it?",
+    "options": {
+      "A": "Changes the destination to 192.168.1.5 port 4000 and forwards it",
+      "B": "Changes the destination to 192.168.1.6 port 4000 and forwards it",
+      "C": "Changes the destination to 192.168.1.6 port 5002 and forwards it",
+      "D": "Drops it, because both the laptops used port 4000 so it can't tell them apart"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q10",
+    "chapter": "Chapter 4",
+    "question": "An ISP has the block 172.20.64.0/19 and splits the whole thing into equal /22 blocks to give to its customers. How many /22 blocks does it get, and what is the last one?",
+    "options": {
+      "A": "8 blocks, the last one is 172.20.92.0/22",
+      "B": "8 blocks, the last one is 172.20.96.0/22",
+      "C": "4 blocks, the last one is 172.20.88.0/22",
+      "D": "16 blocks, the last one is 172.20.94.0/22"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "/19 -> /22 is 3 more bits = 8 blocks of 4 in the 3rd octet: 64, 68, ..., 92."
+  },
+  {
+    "id": "Ch4-Q11",
+    "chapter": "Chapter 4",
+    "question": "A router has four inputs, each receiving traffic at 1Gbps. What switching rate is required to handle all incoming traffic, and where may queuing occur if the switching fabric is slower?",
+    "options": {
+      "A": "4 Gbps; input ports",
+      "B": "4 Gbps; output ports",
+      "C": "1 Gbps; input ports",
+      "D": "1 Gbps; output ports"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q12",
+    "chapter": "Chapter 4",
+    "question": "An organization is assigned the address block 200.23.16.0/23. How many IP addresses in this block can be assigned to hosts?",
+    "options": {
+      "A": "254",
+      "B": "510",
+      "C": "512",
+      "D": "1024"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "/23 = 2^9 = 512 addresses, minus network and broadcast = 510."
+  },
+  {
+    "id": "Ch4-Q13",
+    "chapter": "Chapter 4",
+    "question": "In IPv4 addressing, what does it mean for two host interfaces to be on the same subnet?",
+    "options": {
+      "A": "Their IP addresses share the same subnet prefix (the high-order bits), and they can reach each other without passing through a router",
+      "B": "They were assigned their IP addresses by the same DHCP server",
+      "C": "They share the same public IP address because they sit behind the same NAT router",
+      "D": "Their IP addresses come from the same address block an ISP assigned to their organization"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q14",
+    "chapter": "Chapter 4",
+    "question": "Three input ports each send traffic at 100 Mb/s to the same router output link for 100 ms. The output link transmits at 200 Mb/s throughout the burst. If its queue starts empty and no packets are dropped, approximately how much data is queued when the burst ends?",
+    "options": {
+      "A": "10 megabits",
+      "B": "20 megabits",
+      "C": "30 megabits",
+      "D": "0 megabits"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Arrivals 300 Mb/s, departures 200 Mb/s -> 100 Mb/s excess * 0.1 s = 10 Mb."
+  },
+  {
+    "id": "Ch4-Q15",
+    "chapter": "Chapter 4",
+    "question": "A 4000-byte IPv4 datagram (consisting of a 20-byte IP header and 3980 byte payload) much traverse a link with a MTU of 1500 bytes. Assuming no IP options are used, what is the total length (including header) and the fragment offset of the second fragment?",
+    "options": {
+      "A": "Total length = 1500 bytes, offset = 185",
+      "B": "Total length = 1480 bytes, offset = 185",
+      "C": "Total length = 1500 bytes, offset = 1480",
+      "D": "Total length = 1040 bytes, offset = 370"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Each fragment carries 1480 data bytes; 2nd fragment is 1500 bytes total, offset 1480/8 = 185."
+  },
+  {
+    "id": "Ch4-Q16",
+    "chapter": "Chapter 4",
+    "question": "An SDN switch has two flow entries. Priority 100: drop TCP port 22 traffic to 10.1.0.0/16. Priority 50: forward traffic to 10.1.2.0/24 out port 3. What happens to a TCP packet to 10.1.2.5, port 22?",
+    "options": {
+      "A": "It is forwarded out port 3 because /24 is the longer prefix",
+      "B": "It is dropped because the matching entry with higher priority applies",
+      "C": "It is sent to the controller because the two entries conflict",
+      "D": "It is forwarded out port 3 because forward actions override drop actions"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q17",
+    "chapter": "Chapter 4",
+    "question": "A 300 Mbps link uses WFQ for classes 1, 2 and 3, with weights 1, 2 and 5. Classes 1 and 2 always have packets queued, but class 3 is empty. What rate does class 2 receive?",
+    "options": {
+      "A": "75 Mbps",
+      "B": "100 Mbps",
+      "C": "150 Mbps",
+      "D": "200 Mbps"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Only classes 1 and 2 are active: class 2 gets 2/(1+2) * 300 = 200 Mbps."
+  },
+  {
+    "id": "Ch4-Q18",
+    "chapter": "Chapter 4",
+    "question": "How does generalized forwarding differ from destination-based forwarding?",
+    "options": {
+      "A": "Generalized forwarding matches on many different header fields and can take many actions, while destination-based only matches on the destination IP.",
+      "B": "There's no difference",
+      "C": "Destination-based forwarding matches on the header fields from multiple layers and can take many actions, while generalized forwarding matches only on the destination IP address.",
+      "D": "Generalized forwarding cannot forward the packet to the destination IP, but can take actions based on the other fields. Destination-based can only forward to the destination IP."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q19",
+    "chapter": "Chapter 4",
+    "question": "What does a router do when an output port's buffers are full and another datagram arrives?",
+    "options": {
+      "A": "Sends the datagram back to the sender",
+      "B": "Drop the datagram",
+      "C": "Increases the link transmission rate",
+      "D": "Forwards the datagram to the control plane"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q20",
+    "chapter": "Chapter 4",
+    "question": "What is the role of the fowarding table in a router.",
+    "options": {
+      "A": "Determines the output link interface to forward a packet to based on it's headers",
+      "B": "Determines the final destination of the packet",
+      "C": "It does nothing",
+      "D": "Tells the router where the packet came from"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q21",
+    "chapter": "Chapter 4",
+    "question": "What is the main idea of a middlebox?",
+    "options": {
+      "A": "Only to forward packets using the destination IP address",
+      "B": "To assign MAC addresses to hosts",
+      "C": "To preform functions beyond a standard IP router's (Such as NAT or firewall)",
+      "D": "To copmute forwarding tables for all routers"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q22",
+    "chapter": "Chapter 4",
+    "question": "Host B recieves an IP datagram carrying a TCP segment. How does B's network layer know to pass the payload to TCP and not UDP?",
+    "options": {
+      "A": "The Type of Service field tells it",
+      "B": "It looks at the sender's MAC address",
+      "C": "The Protocol field in the IP header is 6, which means TCP",
+      "D": "The destination port number tells it"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q23",
+    "chapter": "Chapter 4",
+    "question": "There are three routers between a source host and a destination host. Ignoring fragmentation, how many interfaces does a datagram pass through, counting the source and desination host interfaces?",
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "4",
+      "D": "1"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Source host (1) + 3 routers * 2 interfaces (6) + destination host (1) = 8."
+  },
+  {
+    "id": "Ch4-Q24",
+    "chapter": "Chapter 4",
+    "question": "why can increasing a raouter's buffer size negatively affect network performance",
+    "options": {
+      "A": "it decreases the physical link speed",
+      "B": "It increases the probability of IP address conflicts",
+      "C": "it prevents routers from forwarding packets",
+      "D": "It can increase queuing delay"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q25",
+    "chapter": "Chapter 4",
+    "question": "Two computers behind the same NAT router communicate with the same external server. How can the NAT router distinguish their returning traffic?",
+    "options": {
+      "A": "By using different translated port numbers",
+      "B": "By assigning both computers different public IP addresses",
+      "C": "By examining the TTL field",
+      "D": "By using the external server's MAC address"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q26",
+    "chapter": "Chapter 4",
+    "question": "What is the primary function of the network layer's data plane?",
+    "options": {
+      "A": "To determine the entire path a packet takes through the network.",
+      "B": "To establish a connection between to end systems.",
+      "C": "To forward incoming packets to the appropriate router output port.",
+      "D": "To exchange router serial numbers between routers."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q27",
+    "chapter": "Chapter 4",
+    "question": "A router has two forwarding entries, 172.16.10.0/24 and 172.16.11.0/24, that both use interface 2. Which single CIDR prefix covers exactly the same addresses as those two entries combined?",
+    "options": {
+      "A": "172.16.8.0/22",
+      "B": "172.16.10.0/23",
+      "C": "172.16.10.0/24",
+      "D": "172.16.12.0/23"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "172.16.10.0/24 + 172.16.11.0/24 aggregate to 172.16.10.0/23."
+  },
+  {
+    "id": "Ch4-Q28",
+    "chapter": "Chapter 4",
+    "question": "Two packets are ready to cross a router’s switching fabric. One needs to go from input 1 to output 2, and the other from input 2 to output 1. Both output ports are available. Which switching fabric can transfer both packets at the same time?",
+    "options": {
+      "A": "Both a shared bus and a crossbar",
+      "B": "A shared bus only",
+      "C": "Neither a shared bus nor a crossbar",
+      "D": "A crossbar only"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q29",
+    "chapter": "Chapter 4",
+    "question": "A 4,000-byte IPv4 datagram (20-byte header, no options) must cross a link with an MTU of 1,500 bytes. How many fragments are created, and what is the Fragment Offset value in the second fragment?",
+    "options": {
+      "A": "2 fragments; offset 185",
+      "B": "3 fragments; offset 185",
+      "C": "3 fragments; offset 1480",
+      "D": "4 fragments; offset 185"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "3980 payload bytes -> 1480 + 1480 + 1020 = 3 fragments; 2nd offset = 1480/8 = 185."
+  },
+  {
+    "id": "Ch4-Q30",
+    "chapter": "Chapter 4",
+    "question": "Traceroute sends probes with TTL = 1, 2, 3, and so on. How does the source learn the IP address of the router 4 hops away?",
+    "options": {
+      "A": "The destination host replies with its full routing table",
+      "B": "Each router appends its own address to the probe's IP options field",
+      "C": "The 4th router sends back a TCP RST segment",
+      "D": "The 4th router drops the probe when TTL hits 0 and replies with an ICMP TTL-exceeded message"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q31",
+    "chapter": "Chapter 4",
+    "question": "What is the primary difference between forwarding and routing in the network layer?",
+    "options": {
+      "A": "Forwarding establishes connections, while routing terminates connections",
+      "B": "Forwarding determines the entire path, while routing moves packets between interfaces",
+      "C": "Forwarding moves packets from an input interface to the appropriate output interface, while routing determines the path packets take from source to destination",
+      "D": "Forwarding ensures reliable delivery, while routing detects transmission errors"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch4-Q32",
+    "chapter": "Chapter 4",
+    "question": "An IPv6 router receives a 1,500-byte packet, but its outgoing link can carry packets no larger than 1,280 bytes. What does the router do?",
+    "options": {
+      "A": "Splits the packet into smaller fragments and forwards them.",
+      "B": "Drops the packet and sends an ICMPv6 Packet Too Big message to the sender.",
+      "C": "Forwards the packet unchanged and lets the next router handle it.",
+      "D": "Removes enough payload bytes to fit the outgoing link."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q1",
+    "chapter": "Chapter 5",
+    "question": "What is the main purpose of a routing algorithm?",
+    "options": {
+      "A": "To assign IP addresses to devices.",
+      "B": "To determine the best path for packets to travel from source to destination.",
+      "C": "To detect errors in transmitted packets.",
+      "D": "To control the transmission speed of a netw"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q2",
+    "chapter": "Chapter 5",
+    "question": "What is the primary purpose of BGP in computer networking?",
+    "options": {
+      "A": "To route packets within a single local network",
+      "B": "To detect corrupted data during transmission",
+      "C": "To assign IP addresses to network devices",
+      "D": "To exchange routing information between autonomous systems"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q3",
+    "chapter": "Chapter 5",
+    "question": "What is the main difference between per-router control and software-defined networking (SND) control?",
+    "options": {
+      "A": "Per-router control uses a central server to compute forwarding tables, while SDN lets each router compute its own table",
+      "B": "Per-router control runs routing algorithms inside every router, while SDN uses a logically centralized controller to compute and distribute forwarding tables",
+      "C": "Per-router control only works for wireless networks, while SDN only works for wired networks",
+      "D": "Per-router control handles packet encryption, while SDN handles physical cable connections"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q4",
+    "chapter": "Chapter 5",
+    "question": "What is the primary purpose of the Internet Control Message Protocol (ICMP)?",
+    "options": {
+      "A": "To assign permanent IP addresses to newly connected hosts",
+      "B": "To translate human-readable domain names into IP addresses",
+      "C": "To allow hosts and routers to communicate network-layer error reports and diagnostic information",
+      "D": "To guarantee that packets arrive in order without any packet loss"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q5",
+    "chapter": "Chapter 5",
+    "question": "Router Y uses distance-vector routing with poisoned reverse. Y's least-cost path to destination X goes through neighbor Z. What distance to X does Y advertise to Z?",
+    "options": {
+      "A": "Y's actual least-cost distance to X",
+      "B": "Inifinity",
+      "C": "0",
+      "D": "The cost of the link between Y and Z"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q6",
+    "chapter": "Chapter 5",
+    "question": "How does traceroute exploit ICMP to provide network mapping and RTT metrics?",
+    "options": {
+      "A": "The client sends an ICMP echo request with a TTL of 1 to the first hop, from there each router in the chain resets the TTL and sends the packet on, and then sends an ICMP 'Time Exceeded' message back to the host that began the trace route. The responses are used to map the network and calculate RTT",
+      "B": "ICMP initiaites a TCP connection with each router along the path, using the handshake the traceroute program can determine RTT and the location of the router.",
+      "C": "By sending packets with incrementing TTL values, traceroute forces each router along the path to return an ICMP Type 11 (TTL expired) message back to the origin. Each recieved ICMP Type 11 packet contains the IP of the router that sent it enabling both mapping and RTT to be calculated.",
+      "D": "traceroute sends ICMP type 10 messages (router discovery) to each router along the route increasing TTL for each sucessive router it reaches. Each router along the path sends back it's routing table advertisements which enables traceroute to map the route and establish the RTT to each router."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q7",
+    "chapter": "Chapter 5",
+    "question": "Network x is a customer connected to both ISP B and ISP C. x knows a path to C, but when it sends BGP advertisements to B, it leaves that path out. Why would x do that?",
+    "options": {
+      "A": "To keep the AS-PATH short so B's routes don't get rejected.",
+      "B": "So B doesn't start sending it's traffic for C through x.",
+      "C": "Because x only learned that path through iBGP, so it can't share it.",
+      "D": "To stop a routing loop from forming between B and C"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q8",
+    "chapter": "Chapter 5",
+    "question": "If a router malfunctions and advertises incorrect link costs, how does the impact differ between link-state and distance-vector routing?",
+    "options": {
+      "A": "In LS, the error spreads to every router because LS advertisements are flooded across the whole network. In DV, it stays local because routers only talk to their neighbors.",
+      "B": "In DV, the error is fixed quickly because neighbors compare costs and reject values that don't match. In LS, every router accepts a bad cost.",
+      "C": "In LS, each router advertises only its own link costs and computes its own table, so the error stays limited. In DV, a wrong path cost can spread as other routers use it to build their own tables.",
+      "D": "There's no real difference. Both algorithms run Bellman-Ford on the advertised costs, so bad values affect both the same way."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q9",
+    "chapter": "Chapter 5",
+    "question": "In the distance vector routing algorithm, when does a router notify its neighboring routers of an update?",
+    "options": {
+      "A": "Every time it forwards a packet",
+      "B": "Only when its distance vector changes",
+      "C": "Only when a new router joins the network",
+      "D": "Every time it receives a distance vector, regardless of whether its own distance vector changes"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q10",
+    "chapter": "Chapter 5",
+    "question": "which routing algorithm does OSPF use to calculate the least-cost path to destination?",
+    "options": {
+      "A": "Djikstra's Algorithm",
+      "B": "Distance vector algorithm",
+      "C": "Bellman-ford algorithm",
+      "D": "Open Source Path Finder"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q11",
+    "chapter": "Chapter 5",
+    "question": "A packet reaches a router with a Time To Live of 1 but the packet still needs to travel further. What does the router do?",
+    "options": {
+      "A": "Forwards the packet with a TTL of 0",
+      "B": "Forwards the packet with a TTL of 1",
+      "C": "Resets the TTL to its original value and forwards the packet",
+      "D": "Drops the packet and sends a Time Exceeded message back to the sender"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q12",
+    "chapter": "Chapter 5",
+    "question": "Why does Open Shortest Path First divide a larger network into areas?",
+    "options": {
+      "A": "to achieve scalability",
+      "B": "To encrypt traffic",
+      "C": "To make every router use the same forwarding table",
+      "D": "To assign IP addresses automatically"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q13",
+    "chapter": "Chapter 5",
+    "question": "What information does a router need to run a link-state routing algorithm?",
+    "options": {
+      "A": "Only the costs of its directly connected links",
+      "B": "The complete network topology and link costs",
+      "C": "Only the distance vectors of neighboring routers",
+      "D": "Only the number of hops to each destination"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q14",
+    "chapter": "Chapter 5",
+    "question": "In link-state routing, why can using traffic volume to determine link costs cause routing oscillations?",
+    "options": {
+      "A": "Changes in routing paths redistribute traffic, which changes link costs and can cause routers to select different paths again.",
+      "B": "Routers cannot update their forwarding tables once a path has been selected.",
+      "C": "Routers always select the path with the highest traffic volume.",
+      "D": "Link costs remain constant even when network congestion changes."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q15",
+    "chapter": "Chapter 5",
+    "question": "Which of the following best describes the concept of Hot Potato Routing in an Autonomous System?",
+    "options": {
+      "A": "Selecting the route with the fewest total AS hops regardless of internal link costs",
+      "B": "Choosing the local gateway router with the lowest intra-domain cost, without worrying about the inter-domain cost",
+      "C": "Forwarding a packet to any available neighbor whenever a router's forwarding table is full",
+      "D": "Advertising a route to all neighboring ISPs so traffic leaves the network as quickly as possible"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q16",
+    "chapter": "Chapter 5",
+    "question": "In a two-level Hierarchical OSPF network, what is the specific role of an area border router?",
+    "options": {
+      "A": "Flooding detailed link-state advertisements from its local area to every router in all other areas",
+      "B": "Connecting the Autonomous System directly to external Autonomous Systems",
+      "C": "Summarizing distances to destinations within its own area and advertising them in the backbone",
+      "D": "Running OSPF strictly within the backbone without participating in any local area"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q17",
+    "chapter": "Chapter 5",
+    "question": "Why can a link-cost increase take longer to propagate through a distance-vector network than a link-cost decrease?",
+    "options": {
+      "A": "Routers may repeatedly mistake neighboring routers' outdated distance estimates for alternative paths.",
+      "B": "Routers prioritize messages advertising lower link costs.",
+      "C": "Increases require routers to reconstruct the entire network topology.",
+      "D": "Increases are communicated through periodic updates, whereas decreases are communicated immediately."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch5-Q19",
+    "chapter": "Chapter 5",
+    "question": "A router using a least-cost routing algorithm has two available paths to a destination. Path 1 consists of two links, each with a cost of 5. Path 2 consists of three links, each with a cost of 2. Which path should the router select?",
+    "options": {
+      "A": "Path 1, because it contains fewer links.",
+      "B": "Path 2, because it has a lower total cost.",
+      "C": "Either path, because they reach the same destination.",
+      "D": "Neither path, because the individual link costs are different."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Path 1 = 5+5 = 10, Path 2 = 2+2+2 = 6, so Path 2."
+  },
+  {
+    "id": "Ch5-Q20",
+    "chapter": "Chapter 5",
+    "question": "In a distributed routing algorithm, how can a router eventually determine the least-cost path to a nonadjacent destination?",
+    "options": {
+      "A": "By exchanging routing information with its neighbors over successive iterations.",
+      "B": "By selecting its lowest-cost neighboring link without considering subsequent links.",
+      "C": "By requesting a complete forwarding table from a centralized controller.",
+      "D": "By assuming all unknown link costs are equal to its directly connected link costs."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q1",
+    "chapter": "Chapter 8",
+    "question": "Alice receives a message and a digital signature from Bob. Assuming Alice has Bob's authentic public key, how can she verify that the message came from Bob and has not been modified?",
+    "options": {
+      "A": "Decrypt the message using Bob's public key.",
+      "B": "Use Bob's public key to verify the signature against a hash of the received message.",
+      "C": "Use Alice's private key to verify Bob's signature.",
+      "D": "Compare the message to an unkeyed hash sent along with it."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q2",
+    "chapter": "Chapter 8",
+    "question": "Which of the following best describes the difference between message confidentiality and message integrity?",
+    "options": {
+      "A": "Message confidentiality ensures that a message has not been modified, while message integrity prevents unauthorized users from reading it.",
+      "B": "Message confidentiality prevents unauthorized users from reading a message, while message integrity ensures that modifications to the message can be detected.",
+      "C": "Message confidentiality prevents unauthorized users from reading a message, while message integrity verifies the identity of the sender.",
+      "D": "Message confidentiality and message integrity both prevent unauthorized users from reading a message."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q3",
+    "chapter": "Chapter 8",
+    "question": "Choose the incorrect statement: Why are hashes used in cryptography instead of checksums?",
+    "options": {
+      "A": "Reversing a hash is computationally infeasible.",
+      "B": "Hashes allow the recipient to distinguish between bit-flip errors and malicious activity.",
+      "C": "Even a one-bit change will result in a new hash, so the chance of a collision is low.",
+      "D": "Finding two messages with the same hash is computationally infeasible."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "B is the incorrect statement: a hash alone can't tell accidental bit errors from tampering."
+  },
+  {
+    "id": "Ch8-Q4",
+    "chapter": "Chapter 8",
+    "question": "What is an important difference between symmetric-key encryption and public-key encryption?",
+    "options": {
+      "A": "Symmetric-key encryption uses the same secret key for encryption and decryption, while public-key encryption uses a public key and private key.",
+      "B": "Symmetric-key encryption does not use keys, while public-key encryption uses one secret key.",
+      "C": "Public-key encryption is only used to encrypt messages, while symmetric-key encryption is only used to create digital signatures.",
+      "D": "Both systems require the sender and receiver to share the same public key."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q5",
+    "chapter": "Chapter 8",
+    "question": "A user connects to a website using HTTPS instead of HTTP. What is the main security benefit of HTTPS?",
+    "options": {
+      "A": "It prevents all packet loss during transmission.",
+      "B": "It encrypts communication between the browser and server using TLS.",
+      "C": "It guarantees that the website will load faster.",
+      "D": "It hides the user's IP address from the server."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q6",
+    "chapter": "Chapter 8",
+    "question": "Which of the following is NOT true about VPNS?",
+    "options": {
+      "A": "They are built over the public internet.",
+      "B": "They use IPsec datagrams.",
+      "C": "They use IPv4 datagrams.",
+      "D": "They more widely use the AH (Authentication header) protocol over the ESP (Encapsulation Security) Protocol."
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "ESP is the widely used IPsec protocol (it provides confidentiality); AH is rarely used."
+  },
+  {
+    "id": "Ch8-Q7",
+    "chapter": "Chapter 8",
+    "question": "What three keys does a sender need to send a message with, confidentiality, message integrity and sender authentication?",
+    "options": {
+      "A": "Senders private key, senders public key, and receivers public key",
+      "B": "Recievers public key, the CA's private key, and a new symetric key",
+      "C": "senders public key, receivers private key, and a new symmetric key",
+      "D": "Senders private key, receivers public key, and a new symmetric key"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q8",
+    "chapter": "Chapter 8",
+    "question": "What two types of attacks occur when a bad guy intercepts a message between the sender and receiver and fakes a source address for a response",
+    "options": {
+      "A": "Impersonation and inserting",
+      "B": "Hijacking and denial of service",
+      "C": "Eavesdropping and Impersonation",
+      "D": "Inserting and hijacking"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Intercepting = eavesdropping; faking a source address = impersonation."
+  },
+  {
+    "id": "Ch8-Q9",
+    "chapter": "Chapter 8",
+    "question": "In secure e-mail, why does the sender sign a hash of the message with her private key rather than encrypting the entire message with her private key?",
+    "options": {
+      "A": "Public-key encryption is computationally expensive for long messages, so signing the short fixed-length digest is much faster and produces a much shorter signature.",
+      "B": "Public-key encryption is computationally expensive for long messages, so signing the digest is faster — but it provides weaker integrity protection than signing the whole message would.",
+      "C": "A private key can only encrypt data shorter than the key length, so signing a full-length message is impossible.",
+      "D": "Signing the digest also keeps the message contents confidential from eavesdroppers."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q10",
+    "chapter": "Chapter 8",
+    "question": "What trusted third-party entity is responsible for verifying identities and certifying the ownership of public keys in public-key cryptography?",
+    "options": {
+      "A": "Internet Service Provider (ISP)",
+      "B": "Certificate Authority (CA)",
+      "C": "Domain Name System (DNS)",
+      "D": "Key Distribution Center (KDC)"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q11",
+    "chapter": "Chapter 8",
+    "question": "Which of the following scenarios describes a violation of message integrity?",
+    "options": {
+      "A": "A third party intercepts and decrypts a message in transit and reads its contents.",
+      "B": "A third party intercepts a message in transit and inserts a malicious download link.",
+      "C": "An attacker sends an email using a spoofed address to impersonate someone the receiver trusts.",
+      "D": "An attacker prevents the intended receiver from accessing a message."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q12",
+    "chapter": "Chapter 8",
+    "question": "Which of the following statements about the Advanced Encryption Standard (AES) is FALSE?",
+    "options": {
+      "A": "AES is the current standard for public-key encryption.",
+      "B": "AES processes data in 128-bit blocks",
+      "C": "AES allows for multiple key lengths.",
+      "D": "A Brute-force attack against AES would take significantly longer than a brute-force attack against the Data Encryption Standard (DES)"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q13",
+    "chapter": "Chapter 8",
+    "question": "What is the main Job of a Firewall?",
+    "options": {
+      "A": "Encyrpt all traffic leaving an orginizations network",
+      "B": "To isolate an organization's internal network from the Internet, allowing some packets through and blocking others",
+      "C": "To translate hostnames into IP addresses",
+      "D": "To assign IP addresses to hosts on a network"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q14",
+    "chapter": "Chapter 8",
+    "question": "What is a nonce in network security?",
+    "options": {
+      "A": "A number that is used only once, to protect against a replay attack",
+      "B": "A key shared by two users for a symmetric encryption",
+      "C": "A fixed length hash of a message",
+      "D": "A certificate that binds a public key to an identity"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q15",
+    "chapter": "Chapter 8",
+    "question": "Which of the following does TLS NOT provide",
+    "options": {
+      "A": "Confidentiality",
+      "B": "Integrity",
+      "C": "Client authorization",
+      "D": "Authentication"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "TLS provides confidentiality, integrity and authentication, not authorization."
+  },
+  {
+    "id": "Ch8-Q16",
+    "chapter": "Chapter 8",
+    "question": "Alice wants to send Bob a message using public-key cryptography so that only Bob can read it. which key should she encrypt it with",
+    "options": {
+      "A": "Alices's private key",
+      "B": "Alices's public key",
+      "C": "Bob's private key",
+      "D": "Bob's public key"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q17",
+    "chapter": "Chapter 8",
+    "question": "Suppose Alice sends a message to Bob using asymmetric-key encryption with Bob's public key, ensuring that unauthorized individuals cannot read the message. However, Bob has no way to verify whether or not the message was modified during transmission. Which statement correctly describes the security properties of this communication?",
+    "options": {
+      "A": "Both message integrity and confidentiality are guaranteed.",
+      "B": "Message integrity is provided, but message confidentiality is not guaranteed.",
+      "C": "Message confidentiality is provided, but message integrity is not guaranteed.",
+      "D": "Neither message integrity or confidentiality is guaranteed"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q18",
+    "chapter": "Chapter 8",
+    "question": "What is the primary difference between a stateful packet filter and a traditional stateless filter?",
+    "options": {
+      "A": "A stateless packet filter examines the entire application-layer message",
+      "B": "A stateful packet filter only examines destination IP address",
+      "C": "A stateless packet filter maintains a record of active TCP components",
+      "D": "A stateful packet filter tracks active connections and uses connection information when determingin whether to accept or reject packets"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q19",
+    "chapter": "Chapter 8",
+    "question": "What specific type of arithemtic is RSA encryption based on?",
+    "options": {
+      "A": "Modulo",
+      "B": "Two's compliment",
+      "C": "Long Division",
+      "D": "Logarithm"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q20",
+    "chapter": "Chapter 8",
+    "question": "Which of the following is not a property of \"secure communication\"?",
+    "options": {
+      "A": "Confidentiality",
+      "B": "End Point Authentication",
+      "C": "Operational Security",
+      "D": "Attack Invulnerability"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q21",
+    "chapter": "Chapter 8",
+    "question": "An organization uses an IPsec VPN to ceonnect its headquarters to one external office and 3 remote employees. Each remote employee has their own secure connection to headquarters, and all connections support bidirectional traffic. How many Security Associations (SAs) are required?",
+    "options": {
+      "A": "4 SAs",
+      "B": "10 SAs",
+      "C": "5 SAs",
+      "D": "8 SAs"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "SAs are unidirectional: 4 connections (1 office + 3 employees) * 2 directions = 8."
+  },
+  {
+    "id": "Ch8-Q22",
+    "chapter": "Chapter 8",
+    "question": "Why is sending an encrypted password over a network insufficient to prevent authentication attacks?",
+    "options": {
+      "A": "An attacker can potentially determine the password by analyzing patterns in encrypted data.",
+      "B": "An attacker can capture and replay the encrypted password to impersonate the legitimate user.",
+      "C": "Encryption prevents the server from verifying the user's identity.",
+      "D": "Encrypting a password does not guarantee that that the password is complex enough"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q23",
+    "chapter": "Chapter 8",
+    "question": "Which type of attack attempts to make a network service unavaliable by overwhelming its resources?",
+    "options": {
+      "A": "Denial-of-Service(DoS)",
+      "B": "Eavesdropping",
+      "C": "IP-Spoofing",
+      "D": "Sniffing"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q24",
+    "chapter": "Chapter 8",
+    "question": "Why are TCP / UDP headers not encrypted?",
+    "options": {
+      "A": "Routers would be unable to deliver packets to the correct locations if they could not read the message headers.",
+      "B": "Providing guessable or known values at the beginning or end of an encrypted packet allows a bad actor to execute a plain-text attack, where they can find the encryption key being used.",
+      "C": "While TLS can encrypt UDP and TCP headers, the application layer could become unnecessarily slow if TCP/UDP headers were encrypted.",
+      "D": "TCP and UDP headers are encrypted."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "TLS runs above TCP, so lower-layer headers stay readable for delivery along the path."
+  },
+  {
+    "id": "Ch8-Q26",
+    "chapter": "Chapter 8",
+    "question": "Why does an application gateway need to work with a router filter to be effective?",
+    "options": {
+      "A": "The application gateway can't inspect application-layer data, so the router filter has to do deep packet inspection for it.",
+      "B": "Without the router filter, internal hosts could send traffic straight to the outside and skip the gateway. The router filter blocks all traffic except traffic coming from or going to the gateway, so every connection has to pass through it.",
+      "C": "The router filter encrypts traffic between internal hosts and the gateway, so user credentials stay safe during authentication.",
+      "D": "The application gateway only handles UDP traffic, so the router filter has to handle all TCP traffic."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q27",
+    "chapter": "Chapter 8",
+    "question": "Which of the following statements about application gateways and router filters is false?",
+    "options": {
+      "A": "An application gateway is application-specific, so a separate gateway is needed for each application",
+      "B": "The router filter blocks all traffic except traffic coming from or going to the gateway, so users can't bypass it",
+      "C": "The application gateway only handles UDP traffic, so the router filter has to handle all TCP traffic",
+      "D": "An application gateway can make decisions based on user identity."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q29",
+    "chapter": "Chapter 8",
+    "question": "Why is a single block cipher applied to uniform blocks of a message insufficient for computer networking applications?",
+    "options": {
+      "A": "An attack can guess cleartext and even decrypt the cipher using indentical blocks of ciphertext",
+      "B": "Ciphers with large block sizes are inefficient at encrypting long messages or streams of data.",
+      "C": "It is too easy to decrypt block ciphers using brute-foce attacks.",
+      "D": "It is difficult to decrypt ciphertext blocks of long messages or streams of data back into cleartext."
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q30",
+    "chapter": "Chapter 8",
+    "question": "Why does the TCP handshake protocol and authentication protocols both use nonces?",
+    "options": {
+      "A": "Nonces can be continually reused between sender and receiver to authenticate and verify their identity.",
+      "B": "Nonces are used to communicate the order in which blocks of messages should be recieved.",
+      "C": "Nonces ensure continuous and valid communication between the sender and receiver.",
+      "D": "Nonces help ensure that the message received is current and not an old copy."
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q31",
+    "chapter": "Chapter 8",
+    "question": "Why does TLS need its own close message?",
+    "options": {
+      "A": "The TCP close invalidates the authentication checks on the records the client already received",
+      "B": "The verified records establish that those records are intact, but they don't establish that the sender finished sending.",
+      "C": "The TCP close confirms that every record reached the client, but only the TLS close record their order",
+      "D": "The TLS close record supplies the key the client needs to authenticate the final data record."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": ""
+  },
+  {
+    "id": "Ch8-Q32",
+    "chapter": "Chapter 8",
+    "question": "What does a valid signature tell you about the sender?",
+    "options": {
+      "A": "That the included public key can also encrypt a reply to the message",
+      "B": "That the signature also verifies with Bob's own public key.",
+      "C": "That the message digest was computed using Alice's public key.",
+      "D": "That the public key used to verify the signature actually belongs to Alice"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": ""
+  }
+]
