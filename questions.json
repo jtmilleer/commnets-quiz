@@ -1593,7 +1593,7 @@
   {
     "id": "Ch8-Q21",
     "chapter": "Chapter 8",
-    "question": "An organization uses an IPsec VPN to ceonnect its headquarters to one external office and 3 remote employees. Each remote employee has their own secure connection to headquarters, and all connections support bidirectional traffic. How many Security Associations (SAs) are required?",
+    "question": "An organization uses an IPsec VPN to connect its headquarters to one external office and 3 remote employees. Each remote employee has their own secure connection to headquarters, and all connections support bidirectional traffic. How many Security Associations (SAs) are required?",
     "options": {
       "A": "4 SAs",
       "B": "10 SAs",
