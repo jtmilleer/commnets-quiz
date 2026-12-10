@@ -15,25 +15,34 @@ While answering: type the letter(s) (e.g. "b" or "cd" for select-all),
 """
 import argparse
 import json
+import os
 import random
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 QUESTIONS = HERE / "questions.json"
 STATS = HERE / "quiz_stats.json"
 
+if os.name == "nt":
+    os.system("")  # turns on ANSI color support in the Windows console
+try:
+    sys.stdout.reconfigure(errors="replace")  # don't crash on characters the console can't show
+except AttributeError:
+    pass
+
 GREEN, RED, DIM, BOLD, RESET = "\033[32m", "\033[31m", "\033[2m", "\033[1m", "\033[0m"
 
 
 def load_stats():
     try:
-        return json.loads(STATS.read_text())
+        return json.loads(STATS.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return {}
 
 
 def save_stats(stats):
-    STATS.write_text(json.dumps(stats, indent=2))
+    STATS.write_text(json.dumps(stats, indent=2), encoding="utf-8")
 
 
 def ask(q, shuffle_options):
@@ -89,7 +98,7 @@ def main():
         print("Stats cleared.")
         return
 
-    qs = json.loads(QUESTIONS.read_text())
+    qs = json.loads(QUESTIONS.read_text(encoding="utf-8"))
     stats = load_stats()
 
     if args.chapters:
